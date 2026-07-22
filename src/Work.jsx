@@ -8,9 +8,9 @@ import { faXmark } from "@fortawesome/free-solid-svg-icons";
 export const items = [
   {
     id: 1,
-    url: "Images/Remnants-19.jpg",
+    url: "/Images/Remnants-19.jpg",
     title: "Remnants - a short film",
-    logo: "Images/TitleCard-Remnants.svg",
+    logo: "/Images/TitleCard-Remnants.svg",
     video: "https://player.vimeo.com/video/1117393192?h=a850f6bad3&autoplay=1&title=0&byline=0&portrait=0&muted=1",
     role:"13min | Direction | Editing",
     description:"A short film about friendship, betrayal and violence told through abstract visual storytelling.",
@@ -21,16 +21,16 @@ export const items = [
     bts: 
     [
       "Images/RemnantsBTS/Remnants_Extra-1.jpg",
-       "Images/RemnantsBTS/Remnants-53.jpg", 
-       "Images/RemnantsBTS/Remnants-42.jpg", 
-       "Images/RemnantsBTS/Remnants-14.jpg", 
-       "Images/RemnantsBTS/Remnants-20.jpg", 
-       "Images/RemnantsBTS/Remnants-35.jpg"
+       "/Images/RemnantsBTS/Remnants-53.jpg", 
+       "/Images/RemnantsBTS/Remnants-42.jpg", 
+       "/Images/RemnantsBTS/Remnants-14.jpg", 
+       "/Images/RemnantsBTS/Remnants-20.jpg", 
+       "/Images/RemnantsBTS/Remnants-35.jpg"
       ]
   },
   {
     id: 2,
-    url: "Images/Spiked.jpg",
+    url: "/Images/Spiked.jpg",
     title: "Spiked - interactive awareness campaign",
     logo: "Images/TitleCard-Spiked.svg",
     video: "https://player.vimeo.com/video/1071047759?h=aa95c88333&autoplay=1&title=0&byline=0&portrait=0&muted=1",
